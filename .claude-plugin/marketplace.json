@@ -1,0 +1,11 @@
+{
+  "name": "anki-atomic-deck",
+  "owner": { "name": "lactam6" },
+  "plugins": [
+    {
+      "name": "anki-atomic-deck",
+      "source": "./",
+      "description": "試験問題のJSONから1問1答のAnkiデッキ（.apkg / TSV）を作るスキル"
+    }
+  ]
+}
