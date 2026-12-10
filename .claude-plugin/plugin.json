@@ -1,5 +1,7 @@
 {
   "name": "anki-atomic-deck",
   "version": "1.0.0",
-  "description": "試験問題のJSONから、知識の最小単位を1問1答のAnkiカードにして単元別の .apkg / TSV を作るスキル"
+  "description": "試験問題のJSONから、知識の最小単位を1問1答のAnkiカードにして単元別の .apkg / TSV を作るスキル",
+  "license": "MIT",
+  "repository": "https://github.com/lactam6/anki-atomic-deck"
 }

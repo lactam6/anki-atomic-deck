@@ -42,3 +42,7 @@ skills/anki-atomic-deck/
   SKILL.md             スキル本体
   scripts/             .apkg と TSV を作るスクリプト
 ```
+
+## ライセンス
+
+MIT（[LICENSE](LICENSE)）
