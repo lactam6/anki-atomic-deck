@@ -7,7 +7,7 @@
 ### プラグインとして入れる（Claude Code）
 
 ```
-/plugin marketplace add <このリポジトリのURLかローカルパス>
+/plugin marketplace add lactam6/anki-atomic-deck
 /plugin install anki-atomic-deck@anki-atomic-deck
 ```
 
